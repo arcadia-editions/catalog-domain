@@ -1,9 +1,9 @@
 # catalog-domain
 
 > [!IMPORTANT]
-> **The application was not built from the new specs.** This repository is one of them, and its first version is the tag `spec/2026-12`.
+> **The application was not built from the new specs.** This repository is one of them: `main` is the current spec, and `spec/2026-12` its first version.
 >
-> `catalog-inventory-service-java` was built from `catalog-inventory-api` [`release/service-all/v0.2.1`](https://github.com/arcadia-editions/catalog-inventory-api/tree/release/service-all/v0.2.1) and the flow of `arcadia-editions-architecture` [`baseline/place-order-flow-5`](https://github.com/arcadia-editions/arcadia-editions-architecture/tree/baseline/place-order-flow-5). No microservice implements the products. The specs keep evolving, and the code is not rebuilt from them.
+> Which code corresponds to which tag of the specs is in the README of each service: [catalog-inventory-service-java](https://github.com/arcadia-editions/catalog-inventory-service-java). No code corresponds to this spec: the microservices stay at the original one. The implementation that is adapted to the new specs is [arcadia-editions-modulith-service-kotlin](https://github.com/arcadia-editions/arcadia-editions-modulith-service-kotlin), from `arcadia-editions-modulith-api`.
 
 What the catalog manager and the backoffice do with the products and their stock.
 
