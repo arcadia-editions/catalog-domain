@@ -1,5 +1,10 @@
 # catalog-domain
 
+> [!IMPORTANT]
+> **The application was not built from the new specs.** This repository is one of them, and its first version is the tag `spec/2026-12`.
+>
+> `catalog-inventory-service-java` was built from `catalog-inventory-api` [`release/service-all/v0.2.1`](https://github.com/arcadia-editions/catalog-inventory-api/tree/release/service-all/v0.2.1) and the flow of `arcadia-editions-architecture` [`baseline/place-order-flow-5`](https://github.com/arcadia-editions/arcadia-editions-architecture/tree/baseline/place-order-flow-5). No microservice implements the products. The specs keep evolving, and the code is not rebuilt from them.
+
 What the catalog manager and the backoffice do with the products and their stock.
 
 It holds what belongs to the catalog domain and not to one service. A use case, an event model or a flow is here when its first command is one of a service of this domain.
